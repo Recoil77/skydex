@@ -9076,6 +9076,10 @@
       "at": "2026-12-22T01:49:20Z",
       "sha": "b0197e1"
     },
+    "tic-181958251-eclipsing-binary": {
+      "at": "2026-12-26T19:47:14Z",
+      "sha": "5e51e8b"
+    },
     "tic-184653008-01": {
       "at": "2026-12-24T04:05:04Z",
       "sha": "6a27cc9"
@@ -19736,7 +19740,9 @@
     "4055": "/tess-decam-dtn0001#followup-dtn0001-g-r-colour-gaia-spectra",
     "4056": "/seven-l-dwarfs-2mass-wise-spherex",
     "4057": "/seven-l-dwarf-candidates-galactic-plane",
-    "4058": "/euclid-j101734-672502-m81-dwarf-candidate"
+    "4058": "/euclid-j101734-672502-m81-dwarf-candidate",
+    "4059": "/seven-l-dwarfs-2mass-wise-spherex",
+    "4060": "/tic-181958251-eclipsing-binary"
   },
   "verifications": {
     "jws059": [
