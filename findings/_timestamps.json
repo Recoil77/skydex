@@ -4696,6 +4696,10 @@
       "at": "2026-12-13T21:20:54Z",
       "sha": "748c169"
     },
+    "hd260059-four-bright-gaia-tess-heartbeat-binaries": {
+      "at": "2026-12-26T17:24:18Z",
+      "sha": "672aae5"
+    },
     "heavy-fast-spinners": {
       "at": "2026-12-22T21:39:25Z",
       "sha": "e4968ee"
@@ -4811,6 +4815,10 @@
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf": {
       "at": "2026-12-15T08:08:40Z",
       "sha": "ab1beff"
+    },
+    "hr8077-hr9107-companions-seen": {
+      "at": "2026-12-26T17:24:13Z",
+      "sha": "08f5d84"
     },
     "hsc-coias-itf-0010": {
       "at": "2026-12-14T17:06:08Z",
@@ -19585,7 +19593,9 @@
     "4023": "/young-white-dwarfs-outward-neighbours",
     "4024": "/decam-2025-four-distant-worlds",
     "4025": "/titan-nitrogen-raman-lines",
-    "4026": "/jwst-mirror-dents-dated"
+    "4026": "/jwst-mirror-dents-dated",
+    "4027": "/hd260059-four-bright-gaia-tess-heartbeat-binaries",
+    "4028": "/hr8077-hr9107-companions-seen"
   },
   "verifications": {
     "jws059": [
