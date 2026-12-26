@@ -336,6 +336,10 @@
       "at": "2026-12-19T15:30:52Z",
       "sha": "07c6f89"
     },
+    "alfalfa-pair-centroids": {
+      "at": "2026-12-26T20:51:25Z",
+      "sha": "1f71d8d"
+    },
     "alien-life-claims-audit-2026": {
       "at": "2026-12-13T13:57:07Z",
       "sha": "d6c6385"
@@ -19845,7 +19849,8 @@
     "4073": "/gaia-dr4-9d-chemodynamical-cluster-traceback#followup-hd278427-cluster-velocity",
     "4074": "/xcoldgass-co21-redshift-audit#followup-apex-figure-markers",
     "4075": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-returned-source-flux",
-    "4076": "/rare-occultation-interferometric-companion-trilogy#followup-cena-roche-geometry"
+    "4076": "/rare-occultation-interferometric-companion-trilogy#followup-cena-roche-geometry",
+    "4077": "/alfalfa-pair-centroids"
   },
   "verifications": {
     "jws059": [
