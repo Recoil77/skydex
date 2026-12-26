@@ -14358,6 +14358,10 @@
       "at": "2026-12-22T05:30:19Z",
       "sha": "2c80859"
     },
+    "tic-92016178-eclipses/two-giants": {
+      "at": "2026-12-26T18:26:41Z",
+      "sha": "25d1446"
+    },
     "tic-92350382-02/gaia-dr4-and-triceratops": {
       "at": "2026-12-21T09:31:06Z",
       "sha": "d99aa18"
@@ -15862,6 +15866,9 @@
     ],
     "tic-651059545-eclipse-candidate/decam-eclipse-localization": [
       "findings/followups/tic-651059545-eclipse-candidate/assets/decam-eclipse-localization/localization.png"
+    ],
+    "tic-92016178-eclipses/two-giants": [
+      "findings/followups/tic-92016178-eclipses/assets/two-giants/figure.webp"
     ],
     "tobit-pysr-hi-outer-disk-law/gradient-term-and-selection": [
       "findings/followups/tobit-pysr-hi-outer-disk-law/assets/gradient-term-and-selection/figure.webp"
@@ -19669,7 +19676,8 @@
     "4041": "/an-cam-third-star",
     "4042": "/g-264-012-c-21-hour-year",
     "4043": "/jupiter-seven-temporary-co-orbitals",
-    "4044": "/h502983-detached-tno-57-au"
+    "4044": "/h502983-detached-tno-57-au",
+    "4045": "/tic-92016178-eclipses#followup-two-giants"
   },
   "verifications": {
     "jws059": [
