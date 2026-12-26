@@ -2,7 +2,7 @@
 id: euclid-j101734-672502-m81-dwarf-candidate
 name: "Euclid J101734.6+672502"
 batch_count: null
-short_description: "A tiny, faint swarm of old stars 2.6 degrees from M81, possibly a new dwarf galaxy"
+short_description: "A tiny, faint swarm of old stars 2.7 degrees from M81, possibly a new dwarf galaxy"
 claim: "Euclid DR1 resolves a compact group of 12 star-like sources with old red-giant colours within 0.3 arcmin of RA 154.3943, Dec +67.4172, against 0.51 expected; the brightness of the stars fits the distance of the M81 group, so this is an ultra-faint dwarf galaxy candidate with no earlier report found."
 claim_type: new discovery
 status: candidate
@@ -19,7 +19,7 @@ images:
   fov_arcsec: 72
   survey: auto
   figure: findings/assets/euclid-j101734-672502-m81-dwarf-candidate/figure.webp
-  figure_caption: "Left: Euclid VIS. Middle: positions of sharp sources; red ones have old-giant colours, blue circle 0.3 arcmin. Right: colour and brightness, corrected for dust."
+  figure_caption: "Top left: Euclid VIS. Top middle: positions of sharp sources; red ones have old-giant colours, blue circle 0.3 arcmin. Top right: colour and brightness, corrected for dust. Bottom: the same patch in Euclid VIS and in seven stacked CFHT r photos, same scale; green stars are seen by both, the red one only by Euclid."
 coords:
   ra_deg: 154.3943
   dec_deg: 67.4172
@@ -27,6 +27,9 @@ coords:
 identifiers:
   - "Euclid J101734.6+672502"
 summary_rows:
+  - label: "Second telescope"
+    value: "11 of 12 stars seen in stacked CFHT r"
+    dim: "median 5.6 sigma; the same pattern shifted sideways gives 0.17 +- 0.34"
   - label: "Old-giant stars"
     value: "12 inside 0.3 arcmin"
     dim: "0.51 expected from the surroundings"
@@ -50,7 +53,7 @@ reproduce:
   repo: null
   data_inputs: "Euclid DR1 MER wide-survey catalogue and VIS mosaic"
 credit:
-  observed_by: "ESA Euclid"
+  observed_by: "ESA Euclid; CFHT MegaCam archive"
   measured_by: "Siddharth Bansal, with AI-assisted analysis (Claude)"
   found_by: "Siddharth Bansal"
 data:
@@ -90,5 +93,8 @@ I searched the Euclid DR1 wide catalogue for tight groups of faint, star-like so
 
 In the VIS image the sources are as sharp as stars: 0.741 +- 0.011 of their light within 0.5 arcsec falls in the central 0.16 arcsec radius, against 0.30 for faint galaxies in the same field.
 
+### Second telescope
+I stacked seven archival CFHT MegaCam r-band exposures and measured the light at each Euclid position. Eleven of the 12 stars are above 3 sigma, with a median of 5.6 sigma against 4.5 expected from their Euclid brightness. None of 72 sideways shifts of the pattern came close. The two 548 s exposures and the five later ones each show 10 of the 12 stars on their own. Euclid-M81-UFD1 passes the same test.
+
 ## Discussion
-A distant galaxy cluster would show fuzzy sources, which are not in excess here. The distance rests on only a few bright giants, so it is rough. No diffuse glow is detected, no second telescope has confirmed the stars, and Subaru's legacy archive has no g or i image at this position. Archival CFHT r-band images exist but were not tested; similar ones were too shallow for Euclid-M81-UFD1. The wide search covered thousands of fields, so the quoted strength is higher than the true odds. Deeper two-colour imaging that shows a clear giant branch would confirm or reject it.
+A distant galaxy cluster would show fuzzy sources, which are not in excess here. The distance rests on only a few bright giants, so it is rough. No diffuse glow is detected, and Subaru's legacy archive has no g or i image at this position. The CFHT detection shows that the sources are real and fixed on the sky, but it does not by itself show that they are one galaxy. The wide search covered thousands of fields, so the quoted strength is higher than the true odds. Deeper two-colour imaging that shows a clear giant branch would confirm or reject it.
