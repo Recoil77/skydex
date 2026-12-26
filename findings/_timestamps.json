@@ -1472,6 +1472,10 @@
       "at": "2026-12-26T15:07:16Z",
       "sha": "a818327"
     },
+    "earth-occults-mercury-2039": {
+      "at": "2026-12-26T20:36:45Z",
+      "sha": "0d1e544"
+    },
     "eclipse-1488-cairo-delta-t": {
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
@@ -19808,7 +19812,8 @@
     "4068": "/tic-262605715-triple",
     "4069": "/fashi-dr2-galactic-recombination-lines",
     "4070": "/sn-2011ja-candidate-light-echo#followup-rim-vs-cosmic-rays",
-    "4071": "/tess-gaia-dr4-double-self-lensing-candidates#followup-tic63082902-differential-eclipse"
+    "4071": "/tess-gaia-dr4-double-self-lensing-candidates#followup-tic63082902-differential-eclipse",
+    "4072": "/earth-occults-mercury-2039"
   },
   "verifications": {
     "jws059": [
