@@ -2172,6 +2172,10 @@
       "at": "2026-12-25T03:36:34Z",
       "sha": "2f321b3"
     },
+    "fashi-dr2-galactic-recombination-lines": {
+      "at": "2026-12-26T20:33:33Z",
+      "sha": "342d426"
+    },
     "fashi-dr2-hidden-oh-megamasers": {
       "at": "2026-12-26T14:24:55Z",
       "sha": "4deb414"
@@ -14038,6 +14042,10 @@
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
     },
+    "sn-2011ja-candidate-light-echo/rim-vs-cosmic-rays": {
+      "at": "2026-12-26T20:33:27Z",
+      "sha": "957c189"
+    },
     "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": {
       "at": "2026-12-15T17:31:21Z",
       "sha": "9a1bced"
@@ -14169,6 +14177,10 @@
     "tess-decam-dtn0002/dtn0002-sdss-2002-ps1-2011-2014-precovery": {
       "at": "2026-12-18T20:57:21Z",
       "sha": "8146de2"
+    },
+    "tess-gaia-dr4-double-self-lensing-candidates/tic63082902-differential-eclipse": {
+      "at": "2026-12-26T20:34:07Z",
+      "sha": "6f3b8d6"
     },
     "tess-galah-ucac4-301-056063-roap/independent-pixel-and-spectrum-audit": {
       "at": "2026-12-16T22:37:16Z",
@@ -15879,6 +15891,9 @@
       "findings/followups/six-bright-dwarf-and-extreme-tnos-decam-cfht/assets/lk15-decam-2018/evidence.webp",
       "findings/followups/six-bright-dwarf-and-extreme-tnos-decam-cfht/assets/lk15-decam-2018/motion.webp"
     ],
+    "sn-2011ja-candidate-light-echo/rim-vs-cosmic-rays": [
+      "findings/followups/sn-2011ja-candidate-light-echo/assets/rim-vs-cosmic-rays/mask.webp"
+    ],
     "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": [
       "findings/followups/southern-cvz-high-eccentricity-detached-ebs/assets/corrected-t0-timing-and-eccentricity/figure.webp"
     ],
@@ -15894,6 +15909,9 @@
     ],
     "tess-decam-dtn0002/dtn0002-sdss-2002-ps1-2011-2014-precovery": [
       "findings/followups/tess-decam-dtn0002/assets/dtn0002-sdss-2002-ps1-2011-2014-precovery/sdss_2002_gri_precovery.webp"
+    ],
+    "tess-gaia-dr4-double-self-lensing-candidates/tic63082902-differential-eclipse": [
+      "findings/followups/tess-gaia-dr4-double-self-lensing-candidates/assets/tic63082902-differential-eclipse/diagnostic.png"
     ],
     "tess-galah-ucac4-301-056063-roap/independent-pixel-and-spectrum-audit": [
       "findings/followups/tess-galah-ucac4-301-056063-roap/assets/independent-pixel-and-spectrum-audit/audit-summary.png"
@@ -19787,7 +19805,10 @@
     "4065": "/gaia-dr4-switching-orbits#followup-hd18195-finite-mass",
     "4066": "/galah-dr4-twelve-extreme-ree-ap-candidates#followup-tic-453557701-tess-doublet",
     "4067": "/rare-occultation-interferometric-companion-trilogy#followup-cena-opacity-vs-delay",
-    "4068": "/tic-262605715-triple"
+    "4068": "/tic-262605715-triple",
+    "4069": "/fashi-dr2-galactic-recombination-lines",
+    "4070": "/sn-2011ja-candidate-light-echo#followup-rim-vs-cosmic-rays",
+    "4071": "/tess-gaia-dr4-double-self-lensing-candidates#followup-tic63082902-differential-eclipse"
   },
   "verifications": {
     "jws059": [
