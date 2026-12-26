@@ -8156,6 +8156,10 @@
       "at": "2026-12-19T15:33:36Z",
       "sha": "8594cfc"
     },
+    "sdss-asteroids-in-fibres": {
+      "at": "2026-12-26T17:31:25Z",
+      "sha": "f936efc"
+    },
     "sdss-dr17-four-lowz-little-red-dots": {
       "at": "2026-12-18T11:36:09Z",
       "sha": "e07f580"
@@ -19595,7 +19599,8 @@
     "4025": "/titan-nitrogen-raman-lines",
     "4026": "/jwst-mirror-dents-dated",
     "4027": "/hd260059-four-bright-gaia-tess-heartbeat-binaries",
-    "4028": "/hr8077-hr9107-companions-seen"
+    "4028": "/hr8077-hr9107-companions-seen",
+    "4029": "/sdss-asteroids-in-fibres"
   },
   "verifications": {
     "jws059": [
