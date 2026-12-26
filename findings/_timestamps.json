@@ -13602,6 +13602,10 @@
       "at": "2026-12-26T20:27:42Z",
       "sha": "7764f60"
     },
+    "rare-occultation-interferometric-companion-trilogy/cena-roche-geometry": {
+      "at": "2026-12-26T20:46:50Z",
+      "sha": "a281c46"
+    },
     "rave-j040618-giant-roche-limit/dr4-sb1-roche-class-test": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -15693,6 +15697,9 @@
     ],
     "rare-occultation-interferometric-companion-trilogy/cena-opacity-vs-delay": [
       "findings/followups/rare-occultation-interferometric-companion-trilogy/assets/cena-opacity-vs-delay/cena-scenarios.png"
+    ],
+    "rare-occultation-interferometric-companion-trilogy/cena-roche-geometry": [
+      "findings/followups/rare-occultation-interferometric-companion-trilogy/assets/cena-roche-geometry/cena-roche.png"
     ],
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
@@ -19837,7 +19844,8 @@
     "4072": "/earth-occults-mercury-2039",
     "4073": "/gaia-dr4-9d-chemodynamical-cluster-traceback#followup-hd278427-cluster-velocity",
     "4074": "/xcoldgass-co21-redshift-audit#followup-apex-figure-markers",
-    "4075": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-returned-source-flux"
+    "4075": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-returned-source-flux",
+    "4076": "/rare-occultation-interferometric-companion-trilogy#followup-cena-roche-geometry"
   },
   "verifications": {
     "jws059": [
