@@ -2088,6 +2088,10 @@
       "at": "2026-12-26T18:39:49Z",
       "sha": "7f06bc0"
     },
+    "euclid-j102317-691254-m81-dwarf-candidate": {
+      "at": "2026-12-26T19:07:47Z",
+      "sha": "02b2205"
+    },
     "euclid-l015057-lensed-hidden-quasar": {
       "at": "2026-12-23T16:38:08Z",
       "sha": "071d6e3"
@@ -19686,7 +19690,8 @@
     "4047": "/jupiter-seven-temporary-co-orbitals",
     "4049": "/euclid-j101734-672502-m81-dwarf-candidate",
     "4050": "/seven-l-dwarf-candidates-galactic-plane",
-    "4051": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay"
+    "4051": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay",
+    "4052": "/euclid-j102317-691254-m81-dwarf-candidate"
   },
   "verifications": {
     "jws059": [
