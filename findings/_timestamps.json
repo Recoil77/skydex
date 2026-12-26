@@ -364,6 +364,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "an-cam-third-star": {
+      "at": "2026-12-26T18:25:39Z",
+      "sha": "fac4e68"
+    },
     "ap-col-gaia-dr4-jwst-1184": {
       "at": "2026-12-16T20:11:57Z",
       "sha": "a51a313"
@@ -2228,6 +2232,10 @@
       "at": "2026-12-25T05:02:19Z",
       "sha": "5c27269"
     },
+    "five-cluster-lensed-arc-candidates": {
+      "at": "2026-12-26T18:24:14Z",
+      "sha": "d285255"
+    },
     "five-dwarf-novae-tess-outbursts": {
       "at": "2026-12-24T15:45:58Z",
       "sha": "94adff4"
@@ -2315,6 +2323,10 @@
     "fw-vul-fading-eclipses": {
       "at": "2026-12-23T15:45:36Z",
       "sha": "befa6ce"
+    },
+    "g-264-012-c-21-hour-year": {
+      "at": "2026-12-26T18:25:34Z",
+      "sha": "f52cd14"
     },
     "g-62-34-b": {
       "at": "2026-12-12T04:30:09Z",
@@ -4548,6 +4560,10 @@
       "at": "2026-12-25T12:20:01Z",
       "sha": "06d1f12"
     },
+    "h502983-detached-tno-57-au": {
+      "at": "2026-12-26T18:25:28Z",
+      "sha": "c17a0e5"
+    },
     "halo-dark-companions-five-gaia-dr4": {
       "at": "2026-12-12T11:22:37Z",
       "sha": "eef3c33"
@@ -4623,6 +4639,10 @@
     "hd-209767": {
       "at": "2026-12-11T17:56:57Z",
       "sha": "0a06bb5"
+    },
+    "hd-221202-eclipses-returning": {
+      "at": "2026-12-26T18:23:38Z",
+      "sha": "6150c89"
     },
     "hd-22781-b-and-six-gaia-dr4-true-masses": {
       "at": "2026-12-15T06:14:44Z",
@@ -5091,6 +5111,10 @@
     "jupiter-saturn-itf-2003-2026": {
       "at": "2026-12-22T19:38:23Z",
       "sha": "8eb1304"
+    },
+    "jupiter-seven-temporary-co-orbitals": {
+      "at": "2026-12-26T18:24:40Z",
+      "sha": "9d8347d"
     },
     "jws059": {
       "at": "2026-12-13T21:51:47Z",
@@ -8924,6 +8948,10 @@
       "at": "2026-12-12T01:41:11Z",
       "sha": "7b8ad08"
     },
+    "tic-122332462-single-transit": {
+      "at": "2026-12-26T18:24:08Z",
+      "sha": "6e1c9ae"
+    },
     "tic-12360882-fading-eclipses": {
       "at": "2026-12-23T15:29:17Z",
       "sha": "b8a9c79"
@@ -11733,6 +11761,10 @@
     "euclid-dr1-m81-three-resolved-dwarfs/morphology-trgb-cirrus-redteam-pass": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
+    },
+    "euclid-dr1-m81-three-resolved-dwarfs/subaru-hsc-ufd1-detection": {
+      "at": "2026-12-26T18:23:32Z",
+      "sha": "af9e063"
     },
     "euclid-l2-ctio-stereoscopic-parallax-tno/decam-euclid-four-oppositions": {
       "at": "2026-12-16T05:42:39Z",
@@ -14962,6 +14994,9 @@
     ],
     "euclid-dr1-j1355-6908-achromatic-dual-qso/sir-psf-gate6-self-audit": [
       "findings/followups/euclid-dr1-j1355-6908-achromatic-dual-qso/assets/sir-psf-gate6-self-audit/j1355_sir_psf_audit.webp"
+    ],
+    "euclid-dr1-m81-three-resolved-dwarfs/subaru-hsc-ufd1-detection": [
+      "findings/followups/euclid-dr1-m81-three-resolved-dwarfs/assets/subaru-hsc-ufd1-detection/figure.webp"
     ],
     "fashi-alfalfa-position-dependence/kwon-arecibo-spectra": [
       "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-arecibo-spectra/hydrogen.webp",
@@ -19626,7 +19661,15 @@
     "4032": "/huya-moon-period",
     "4034": "/epic-250158388-planet-candidate",
     "4035": "/three-gaia-dr4-sb2-tess-eclipsers",
-    "4036": "/epic-249709885-planet-candidate"
+    "4036": "/epic-249709885-planet-candidate",
+    "4037": "/hd-221202-eclipses-returning",
+    "4038": "/euclid-dr1-m81-three-resolved-dwarfs#followup-subaru-hsc-ufd1-detection",
+    "4039": "/five-cluster-lensed-arc-candidates",
+    "4040": "/tic-122332462-single-transit",
+    "4041": "/an-cam-third-star",
+    "4042": "/g-264-012-c-21-hour-year",
+    "4043": "/jupiter-seven-temporary-co-orbitals",
+    "4044": "/h502983-detached-tno-57-au"
   },
   "verifications": {
     "jws059": [
