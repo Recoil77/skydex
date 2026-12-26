@@ -2084,6 +2084,10 @@
       "at": "2026-12-22T05:29:32Z",
       "sha": "5752cd5"
     },
+    "euclid-j101734-672502-m81-dwarf-candidate": {
+      "at": "2026-12-26T18:39:49Z",
+      "sha": "7f06bc0"
+    },
     "euclid-l015057-lensed-hidden-quasar": {
       "at": "2026-12-23T16:38:08Z",
       "sha": "071d6e3"
@@ -19679,7 +19683,8 @@
     "4044": "/h502983-detached-tno-57-au",
     "4045": "/tic-92016178-eclipses#followup-two-giants",
     "4046": "/an-cam-third-star",
-    "4047": "/jupiter-seven-temporary-co-orbitals"
+    "4047": "/jupiter-seven-temporary-co-orbitals",
+    "4049": "/euclid-j101734-672502-m81-dwarf-candidate"
   },
   "verifications": {
     "jws059": [
