@@ -12962,6 +12962,10 @@
       "at": "2026-12-15T18:35:22Z",
       "sha": "bb450e2"
     },
+    "galah-dr4-twelve-extreme-ree-ap-candidates/tic-453557701-tess-doublet": {
+      "at": "2026-12-26T20:26:22Z",
+      "sha": "11ae695"
+    },
     "gct-archive-407-tnos/2026gp133-gct0562-decam-2018-nights": {
       "at": "2026-12-23T09:25:26Z",
       "sha": "60afc09"
@@ -15341,6 +15345,9 @@
     ],
     "gaia24bux-early-rise/dss-plates": [
       "findings/followups/gaia24bux-early-rise/assets/dss-plates/dss_plates.png"
+    ],
+    "galah-dr4-twelve-extreme-ree-ap-candidates/tic-453557701-tess-doublet": [
+      "findings/followups/galah-dr4-twelve-extreme-ree-ap-candidates/assets/tic-453557701-tess-doublet/doublet.webp"
     ],
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": [
       "findings/followups/gct-archive-407-tnos/assets/gct0053-resonance-and-gct0516-retrograde-audit/gct-diagnostics.webp"
@@ -19766,7 +19773,8 @@
     "4062": "/teegarden-lunar-transits",
     "4063": "/euclid-j030225-560935-lensed-arc-candidate",
     "4064": "/xcoldgass-co21-redshift-audit",
-    "4065": "/gaia-dr4-switching-orbits#followup-hd18195-finite-mass"
+    "4065": "/gaia-dr4-switching-orbits#followup-hd18195-finite-mass",
+    "4066": "/galah-dr4-twelve-extreme-ree-ap-candidates#followup-tic-453557701-tess-doublet"
   },
   "verifications": {
     "jws059": [
