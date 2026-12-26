@@ -19605,7 +19605,8 @@
     "4027": "/hd260059-four-bright-gaia-tess-heartbeat-binaries",
     "4028": "/hr8077-hr9107-companions-seen",
     "4029": "/sdss-asteroids-in-fibres",
-    "4030": "/asteroid-pair-236777-2025-nn272"
+    "4030": "/asteroid-pair-236777-2025-nn272",
+    "4031": "/gaia-dr4-nearest-stars-dynamics-359-audit"
   },
   "verifications": {
     "jws059": [
