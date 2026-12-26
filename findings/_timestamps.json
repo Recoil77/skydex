@@ -392,6 +392,10 @@
       "at": "2026-12-22T04:05:00Z",
       "sha": "d2746c1"
     },
+    "asas-180735-5929-probable-nova-of-2007": {
+      "at": "2026-12-26T19:29:25Z",
+      "sha": "b68949e"
+    },
     "asas-j091029-4855-single-lined-dark-companion": {
       "at": "2026-12-18T07:11:09Z",
       "sha": "00ce777"
@@ -1491,6 +1495,10 @@
     "eleven-multi-opp-archival-tno-locks-cfht-decam": {
       "at": "2026-12-20T16:11:43Z",
       "sha": "a1972a6"
+    },
+    "eleven-nova-like-eruptions-2007-2021": {
+      "at": "2026-12-26T19:29:25Z",
+      "sha": "b68949e"
     },
     "elg-1-j155337": {
       "at": "2026-12-10T11:45:16Z",
@@ -4264,6 +4272,10 @@
       "at": "2026-12-13T20:37:31Z",
       "sha": "db58f4c"
     },
+    "gaia-dr4-unreported-supernovae": {
+      "at": "2026-12-26T19:29:25Z",
+      "sha": "b68949e"
+    },
     "gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light": {
       "at": "2026-12-22T16:57:35Z",
       "sha": "3ef7004"
@@ -5064,6 +5076,10 @@
       "at": "2026-12-26T13:26:54Z",
       "sha": "9a9cb16"
     },
+    "j184300-034753-flare-forecast-2028": {
+      "at": "2026-12-26T19:29:25Z",
+      "sha": "b68949e"
+    },
     "j184629-secondary-timing": {
       "at": "2026-12-13T17:22:59Z",
       "sha": "1b8f8fa"
@@ -5087,6 +5103,10 @@
     "j2240-2241-stretched-red-dwarf": {
       "at": "2026-12-23T18:01:50Z",
       "sha": "eb62e7e"
+    },
+    "j230641-244055-white-dwarf-clock": {
+      "at": "2026-12-26T19:29:25Z",
+      "sha": "b68949e"
     },
     "jades-171147-hidden-galaxy": {
       "at": "2026-12-25T21:05:19Z",
@@ -11043,6 +11063,14 @@
     "ztf-j0328-1219-jwst-warm-silicate-dust": {
       "at": "2026-12-11T21:00:22Z",
       "sha": "316542d"
+    },
+    "ztf-j034346-401827-221-second-flashes": {
+      "at": "2026-12-26T19:29:25Z",
+      "sha": "b68949e"
+    },
+    "ztf-j054613-330912-160-second-flashes": {
+      "at": "2026-12-26T19:29:25Z",
+      "sha": "b68949e"
     },
     "ztf-j0720-6439-gaia-ztf-ephemeris-lisa": {
       "at": "2026-12-13T21:41:06Z",
@@ -19692,6 +19720,7 @@
     "4050": "/seven-l-dwarf-candidates-galactic-plane",
     "4051": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay",
     "4052": "/euclid-j102317-691254-m81-dwarf-candidate",
+    "4053": "/asas-180735-5929-probable-nova-of-2007",
     "4054": "/gct-archive-407-tnos"
   },
   "verifications": {
