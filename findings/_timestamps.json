@@ -14118,6 +14118,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "tess-decam-dtn0001/dtn0001-g-r-colour-gaia-spectra": {
+      "at": "2026-12-26T19:37:40Z",
+      "sha": "f8cf30a"
+    },
     "tess-decam-dtn0001/dtn0001-independent-gaia-dr4-and-ground": {
       "at": "2026-12-14T17:06:14Z",
       "sha": "9ae4e16"
@@ -15839,6 +15843,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "tess-decam-dtn0001/dtn0001-g-r-colour-gaia-spectra": [
+      "findings/followups/tess-decam-dtn0001/assets/dtn0001-g-r-colour-gaia-spectra/dtn0001-colour.webp"
     ],
     "tess-decam-dtn0002/dtn0002-sdss-2002-ps1-2011-2014-precovery": [
       "findings/followups/tess-decam-dtn0002/assets/dtn0002-sdss-2002-ps1-2011-2014-precovery/sdss_2002_gri_precovery.webp"
@@ -19721,7 +19728,8 @@
     "4051": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay",
     "4052": "/euclid-j102317-691254-m81-dwarf-candidate",
     "4053": "/asas-180735-5929-probable-nova-of-2007",
-    "4054": "/gct-archive-407-tnos"
+    "4054": "/gct-archive-407-tnos",
+    "4055": "/tess-decam-dtn0001#followup-dtn0001-g-r-colour-gaia-spectra"
   },
   "verifications": {
     "jws059": [
