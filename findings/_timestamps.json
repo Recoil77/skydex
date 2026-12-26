@@ -10432,6 +10432,10 @@
       "at": "2026-12-24T08:50:16Z",
       "sha": "d49ec16"
     },
+    "v405-aur-optical-pulse-drift": {
+      "at": "2026-12-26T20:55:50Z",
+      "sha": "33d1883"
+    },
     "v407-cygni-1946": {
       "at": "2026-12-24T13:44:50Z",
       "sha": "af522dd"
@@ -19855,7 +19859,8 @@
     "4075": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-returned-source-flux",
     "4076": "/rare-occultation-interferometric-companion-trilogy#followup-cena-roche-geometry",
     "4077": "/alfalfa-pair-centroids",
-    "4078": "/two-more-gaia-dr4-sb2-tess-eclipsers"
+    "4078": "/two-more-gaia-dr4-sb2-tess-eclipsers",
+    "4079": "/v405-aur-optical-pulse-drift"
   },
   "verifications": {
     "jws059": [
