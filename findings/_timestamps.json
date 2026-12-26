@@ -1772,6 +1772,10 @@
       "at": "2026-12-26T11:31:56Z",
       "sha": "967ad65"
     },
+    "epic-250158388-planet-candidate": {
+      "at": "2026-12-26T17:58:24Z",
+      "sha": "fd103ae"
+    },
     "erass-j064449-gaia-dr4-decam-tde": {
       "at": "2026-12-14T10:36:00Z",
       "sha": "d6187bd"
@@ -8843,6 +8847,10 @@
     "three-four-opp-extreme-and-detached-tnos-decam": {
       "at": "2026-12-20T02:41:42Z",
       "sha": "0ff3dd4"
+    },
+    "three-gaia-dr4-sb2-tess-eclipsers": {
+      "at": "2026-12-26T17:58:58Z",
+      "sha": "eef9d15"
     },
     "three-gaia-white-dwarf-dipper-lookalikes-are-eclipsing-binaries": {
       "at": "2026-12-12T01:03:35Z",
@@ -19611,7 +19619,9 @@
     "4029": "/sdss-asteroids-in-fibres",
     "4030": "/asteroid-pair-236777-2025-nn272",
     "4031": "/gaia-dr4-nearest-stars-dynamics-359-audit",
-    "4032": "/huya-moon-period"
+    "4032": "/huya-moon-period",
+    "4034": "/epic-250158388-planet-candidate",
+    "4035": "/three-gaia-dr4-sb2-tess-eclipsers"
   },
   "verifications": {
     "jws059": [
