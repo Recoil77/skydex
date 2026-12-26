@@ -9980,6 +9980,10 @@
       "at": "2026-12-11T20:43:22Z",
       "sha": "2676028"
     },
+    "two-more-gaia-dr4-sb2-tess-eclipsers": {
+      "at": "2026-12-26T20:53:50Z",
+      "sha": "056ef65"
+    },
     "two-nearby-wd-ns-candidate-orbits-confirmed-from-ground": {
       "at": "2026-12-12T15:33:14Z",
       "sha": "d55abd5"
@@ -19850,7 +19854,8 @@
     "4074": "/xcoldgass-co21-redshift-audit#followup-apex-figure-markers",
     "4075": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-returned-source-flux",
     "4076": "/rare-occultation-interferometric-companion-trilogy#followup-cena-roche-geometry",
-    "4077": "/alfalfa-pair-centroids"
+    "4077": "/alfalfa-pair-centroids",
+    "4078": "/two-more-gaia-dr4-sb2-tess-eclipsers"
   },
   "verifications": {
     "jws059": [
