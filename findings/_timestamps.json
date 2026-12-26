@@ -11850,6 +11850,10 @@
       "at": "2026-12-24T09:08:58Z",
       "sha": "9587751"
     },
+    "fashi-dr1-dark-galaxy-candidates-dr2-audit/returned-source-flux": {
+      "at": "2026-12-26T20:40:22Z",
+      "sha": "ebe4db3"
+    },
     "fashi-dr2-flux-errors-and-snr/hiradio-widths": {
       "at": "2026-12-25T04:33:28Z",
       "sha": "f7eb205"
@@ -12353,6 +12357,10 @@
     "gaia-dr4-948585824160038912-ellipsoidal-dark-companion/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
+    },
+    "gaia-dr4-9d-chemodynamical-cluster-traceback/hd278427-cluster-velocity": {
+      "at": "2026-12-26T20:39:03Z",
+      "sha": "0781b94"
     },
     "gaia-dr4-accreted-halo-ctoi-census/ctoi-tess-asteroid-straylight-refutation": {
       "at": "2026-12-16T05:35:42Z",
@@ -14778,6 +14786,10 @@
       "at": "2026-12-12T05:57:35Z",
       "sha": "97742fb"
     },
+    "xcoldgass-co21-redshift-audit/apex-figure-markers": {
+      "at": "2026-12-26T20:39:41Z",
+      "sha": "bcc3770"
+    },
     "xmm35b/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -15108,6 +15120,9 @@
       "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/positions.webp",
       "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/vectors.webp"
     ],
+    "fashi-dr1-dark-galaxy-candidates-dr2-audit/returned-source-flux": [
+      "findings/followups/fashi-dr1-dark-galaxy-candidates-dr2-audit/assets/returned-source-flux/flux.png"
+    ],
     "fashi-dr2-flux-errors-and-snr/hiradio-widths": [
       "findings/followups/fashi-dr2-flux-errors-and-snr/assets/hiradio-widths/spectrum.webp",
       "findings/followups/fashi-dr2-flux-errors-and-snr/assets/hiradio-widths/widths.webp"
@@ -15228,6 +15243,9 @@
     ],
     "gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries/masses-and-sizes": [
       "findings/followups/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries/assets/masses-and-sizes/orbits.webp"
+    ],
+    "gaia-dr4-9d-chemodynamical-cluster-traceback/hd278427-cluster-velocity": [
+      "findings/followups/gaia-dr4-9d-chemodynamical-cluster-traceback/assets/hd278427-cluster-velocity/distance.webp"
     ],
     "gaia-dr4-accreted-halo-ctoi-census/ctoi-tess-asteroid-straylight-refutation": [
       "findings/followups/gaia-dr4-accreted-halo-ctoi-census/assets/ctoi-tess-asteroid-straylight-refutation/figure.webp"
@@ -16108,6 +16126,9 @@
     ],
     "wisea-j053441-auriga-class1-fader/spherex-dr1-l2-spectrum-2025-2026": [
       "findings/followups/wisea-j053441-auriga-class1-fader/assets/spherex-dr1-l2-spectrum-2025-2026/spherex_followup_figure.webp"
+    ],
+    "xcoldgass-co21-redshift-audit/apex-figure-markers": [
+      "findings/followups/xcoldgass-co21-redshift-audit/assets/apex-figure-markers/diagnostic.png"
     ],
     "ztf-auriga-five-new-variables/tess-ps1-wise": [
       "findings/followups/ztf-auriga-five-new-variables/assets/tess-ps1-wise/eclipsers.jpg"
@@ -19813,7 +19834,10 @@
     "4069": "/fashi-dr2-galactic-recombination-lines",
     "4070": "/sn-2011ja-candidate-light-echo#followup-rim-vs-cosmic-rays",
     "4071": "/tess-gaia-dr4-double-self-lensing-candidates#followup-tic63082902-differential-eclipse",
-    "4072": "/earth-occults-mercury-2039"
+    "4072": "/earth-occults-mercury-2039",
+    "4073": "/gaia-dr4-9d-chemodynamical-cluster-traceback#followup-hd278427-cluster-velocity",
+    "4074": "/xcoldgass-co21-redshift-audit#followup-apex-figure-markers",
+    "4075": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-returned-source-flux"
   },
   "verifications": {
     "jws059": [
