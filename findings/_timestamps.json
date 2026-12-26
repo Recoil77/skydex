@@ -9240,6 +9240,10 @@
       "at": "2026-12-12T20:35:45Z",
       "sha": "a655f69"
     },
+    "tic-262605715-triple": {
+      "at": "2026-12-26T20:30:46Z",
+      "sha": "c1aacd5"
+    },
     "tic-263176654-halo-audit": {
       "at": "2026-12-15T02:11:00Z",
       "sha": "52567e4"
@@ -19782,7 +19786,8 @@
     "4064": "/xcoldgass-co21-redshift-audit",
     "4065": "/gaia-dr4-switching-orbits#followup-hd18195-finite-mass",
     "4066": "/galah-dr4-twelve-extreme-ree-ap-candidates#followup-tic-453557701-tess-doublet",
-    "4067": "/rare-occultation-interferometric-companion-trilogy#followup-cena-opacity-vs-delay"
+    "4067": "/rare-occultation-interferometric-companion-trilogy#followup-cena-opacity-vs-delay",
+    "4068": "/tic-262605715-triple"
   },
   "verifications": {
     "jws059": [
