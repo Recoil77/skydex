@@ -1,0 +1,13 @@
+# version=2022
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|logSNR|seeing|exp|nStars|obsID|obsSubID|remarks
+||DW70005|CCD|T14|2003-02-24T11:08:48.844626Z|135.492157714|18.082218929|0.14062|0.12869|0.2418|Gaia3|24.24|0.240|r|Gaia3|0.747|0.93|480.4|||DW70005X01|3 frames at weighted UTC r.MP9601. direct. Approximate photometry. Research only.
+||DW70005|CCD|T14|2010-07-08T13:45:10.227836Z|4.567736839|0.252702410|0.16000|0.16000|0.6614|Gaia3|24.24|0.260|r|Gaia3|0.695|0.97|540.18|||DW70005X05|3 frames at weighted UTC r.MP9601. direct. Approximate photometry. Research only.
+||DW70005|CCD|T09|2016-04-10T06:10:26.158000Z|165.109879068|8.141984941|0.09500|0.09500|-0.2194|Gaia3|24.49|0.229|r|Gaia3|0.779|0.64|190|||DW70005X07|Single frame HSC-r. direct. Approximate photometry. Research only.
+||DW70005|CCD|T09|2017-02-24T13:23:44.265000Z|202.582102469|-8.008638111|0.07851|0.07851||Gaia3|24.67|0.183|r|Gaia3|0.909|0.76|290|||DW70005X08|Single frame HSC-r2. direct. Approximate photometry. Research only.
+||DW70005|CCD|T09|2017-02-24T15:02:09.625000Z|202.579207692|-8.006945034|0.10387|0.10387||Gaia3|25.00|0.232|r|Gaia3|0.745|0.76|290|||DW70005X09|Single frame HSC-r2. direct. Approximate photometry. Research only.
+||DW70005|CCD|W84|2017-03-24T07:02:38.270228Z|200.516335021|-6.953420240|0.32774|0.32774|-0.0488|Gaia3|24.28|0.374|VR|Gaia3|0.487|1.42|2170|80||DW70005X11|9 frames at weighted UTC VR. motion stack. Approximate photometry. Research only.
+||DW70005|CCD|W84|2017-03-25T05:33:50.863510Z|200.419170191|-6.907494768|0.18051|0.15185|-0.0474|Gaia3|24.33|0.261|VR|Gaia3|0.740|1.24|840|7||DW70005X12|4 frames at weighted UTC VR. motion stack. Approximate photometry. Research only.
+||DW70005|CCD|T09|2024-12-02T14:05:12.223000Z|76.004279704|21.563838111|0.09500|0.09500|0.1087|Gaia3|24.18|0.350|G|Gaia3|0.919|0.79|100|||DW70005X20|Single frame EB-gri. direct. Approximate photometry. Research only.
+||DW70005|CCD|T09|2024-12-02T14:14:01.076000Z|76.003287054|21.563733098|0.09500|0.09500|0.0817|Gaia3|24.35|0.350|G|Gaia3|0.864|0.77|100|||DW70005X21|Single frame EB-gri. direct. Approximate photometry. Research only.
+||DW70005|CCD|T09|2024-12-03T13:34:44.223000Z|75.847544824|21.549982843|0.13135|0.13135|-0.0274|Gaia3|24.77|0.350|G|Gaia3|0.703|0.88|100|||DW70005X22|Single frame EB-gri. direct. Approximate photometry. Research only.
+||DW70005|CCD|T09|2024-12-03T13:43:31.313000Z|75.846520386|21.549847807|0.12593|0.12593|-0.0334|Gaia3|24.72|0.350|G|Gaia3|0.721|0.84|100|||DW70005X23|Single frame EB-gri. direct. Approximate photometry. Research only.

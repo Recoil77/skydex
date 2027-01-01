@@ -1,0 +1,7 @@
+# version=2022
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|logSNR|seeing|exp|nStars|obsID|obsSubID|remarks
+||D170019|CCD|T14|2003-12-24T14:02:15.583132Z|168.989985545|4.806818325|0.1498|0.1498|0.1863|Gaia3|24.54|0.289|r|Gaia3|0.643|0.84|420.18|||D170019A04|3 frames r.MP9601 weighted time. Approximate photometry. Research only.
+||D170019|CCD|T14|2010-07-12T13:43:23.207351Z|5.724734728|0.558535010|0.2107|0.2107|0.0228|Gaia3|24.61|0.304|r|Gaia3|0.614|1.14|1080.4|||D170019A06|6 frames r.MP9601 weighted time. Approximate photometry. Research only.
+||D170019|CCD|T09|2016-04-10T08:06:00.719485Z|164.595715416|7.352090784|0.0900|0.0900|-0.2954|Gaia3|24.54|0.217|r|Gaia3|0.839|0.72|390|||D170019A07|2 frames HSC-r weighted time. Approximate photometry. Research only.
+||D170019|CCD|T09|2017-02-24T13:23:44.265000Z|202.322101808|-6.859402349|0.0637|0.0637||Gaia3|24.46|0.169|r|Gaia3|0.958|0.64|290|||D170019A08|1 x HSC-r2. Approximate photometry. Research only.
+||D170019|CCD|T09|2017-02-24T15:02:09.625000Z|202.319302992|-6.858482561|0.0633|0.0633||Gaia3|24.21|0.162|r|Gaia3|1.001|0.69|290|||D170019A09|1 x HSC-r2. Approximate photometry. Research only.

@@ -1,0 +1,7 @@
+# version=2022
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|logSNR|seeing|exp|nStars|obsID|obsSubID|remarks
+||U110016|CCD|T14|2003-03-12T09:52:37.985991Z|131.112488945|19.011864331|0.1807|0.1807|-0.0108|Gaia3|23.98|0.336|r|Gaia3|0.558|0.93|960.61|||U110016A01|6 frames at weighted UTC. Approximate photometry. Research only.
+||U110016|CCD|T14|2003-04-27T06:39:45.064518Z|130.604001944|18.936378199|0.1500|0.1500|0.1203|Gaia3|24.24|0.269|r|Gaia3|0.687|0.69|420.4|||U110016A05|3 frames at weighted UTC. Approximate photometry. Research only.
+||U110016|CCD|T14|2003-04-30T06:13:44.396466Z|130.795096235|18.875774657|0.1725|0.1725|-0.0103|Gaia3|24.14|0.297|r|Gaia3|0.626|0.94|480.33|||U110016A06|3 frames at weighted UTC. Approximate photometry. Research only.
+||U110016|CCD|T14|2011-08-04T13:22:13.573931Z|38.675621590|13.253459998|0.1761|0.1761|0.0313|Gaia3|24.11|0.35|r|Gaia3|0.515|0.89|720.26|54||U110016A07|MoonSearch stack of 3 MegaCam frames at weighted UTC. Approximate Gaia-based r. Two nights. Research only.
+||U110016|CCD|T14|2011-08-04T13:52:05.043775Z|38.677086421|13.253845011|0.0979|0.0979|0.0320|Gaia3|23.88|0.25|r|Gaia3|0.706|0.70|720.26|56||U110016A08|MoonSearch stack of 3 MegaCam frames at weighted UTC. Approximate Gaia-based r. Two nights. Research only.

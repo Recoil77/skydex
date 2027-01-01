@@ -1,0 +1,9 @@
+# version=2022
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|logSNR|seeing|exp|nStars|obsID|obsSubID|remarks
+||DW70010|CCD|T14|2003-04-30T07:37:52.122001Z|132.414483621|17.858647689|0.15560|0.15560|0.1548|Gaia3|24.30|0.294|r|Gaia3|0.623|0.92|480.32|||DW70010X05|3 frames at weighted UTC r.MP9601. stack. Approximate photometry. Research only.
+||DW70010|CCD|T14|2003-12-25T14:08:13.780582Z|168.372063622|6.054024244|0.14000|0.14000|-0.2212|Gaia3|25.03|0.268|r|Gaia3|0.676|0.81|840.35|||DW70010X06|6 frames at weighted UTC r.MP9601. stack. Approximate photometry. Research only.
+||DW70010|CCD|T14|2010-07-12T13:44:07.660879Z|5.381546969|0.233465010|0.14520|0.14520|0.1280|Gaia3|24.23|0.243|r|Gaia3|0.738|1.09|1080.4|||DW70010X08|6 frames at weighted UTC r.MP9601. stack. Approximate photometry. Research only.
+||DW70010|CCD|T09|2017-02-24T13:40:25.562000Z|199.364451575|-7.305405118|0.10000|0.10000||Gaia3|24.81|0.175|r|Gaia3|0.932|0.58|290|||DW70010X09|Single frame HSC-r2. single. Approximate photometry. Research only.
+||DW70010|CCD|T09|2017-02-24T14:45:38.984000Z|199.361601315|-7.303902496|0.12537|0.12537||Gaia3|24.95|0.261|r|Gaia3|0.670|0.79|290|||DW70010X10|Single frame HSC-r2. single. Approximate photometry. Research only.
+||DW70010|CCD|T09|2017-02-24T15:24:01.377000Z|199.359897569|-7.303048865|0.10000|0.10000||Gaia3|24.94|0.203|r|Gaia3|0.823|0.58|290|||DW70010X11|Single frame HSC-r2. single. Approximate photometry. Research only.
+||DW70010|CCD|X11|2017-04-22T05:07:40.745960Z|193.545416160|-4.417101422|0.17000|0.17000|-0.2766|Gaia3|24.11|0.209|r|Gaia3|0.722|1.15|450|||DW70010X13|3 frames at weighted UTC r_SDSS. motion stack. Approximate photometry. Research only.

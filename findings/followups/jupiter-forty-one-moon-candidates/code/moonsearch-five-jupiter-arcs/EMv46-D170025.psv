@@ -1,0 +1,11 @@
+# version=2022
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|logSNR|seeing|exp|nStars|obsID|obsSubID|remarks
+||D170025|CCD|T14|2003-03-12T09:51:47.987257Z|131.811483421|19.745994467|0.1981|0.1981|-0.0099|Gaia3|23.74|0.283|r|Gaia3|0.656|0.94|480.31|||D170025A01|3 frames r.MP9601 weighted time. Approximate photometry. Research only.
+||D170025|CCD|T14|2003-04-25T07:12:34.402193Z|132.444838654|19.396303929|0.1700|0.1700|0.1309|Gaia3|24.35|0.316|r|Gaia3|0.591|0.94|280.29|||D170025A03|2 frames r.MP9601 weighted time. Approximate photometry. Research only.
+||D170025|CCD|T14|2003-04-27T08:13:21.606354Z|132.611518085|19.338800679|0.1397|0.1397|0.2891|Gaia3|24.16|0.287|r|Gaia3|0.647|0.85|420.36|||D170025A04|3 frames r.MP9601 weighted time. Approximate photometry. Research only.
+||D170025|CCD|T14|2003-04-30T06:24:15.707802Z|132.869517377|19.250707756|0.1543|0.1543|-0.0689|Gaia3|24.10|0.272|r|Gaia3|0.680|1.03|480.35|||D170025A05|3 frames r.MP9601 weighted time. Approximate photometry. Research only.
+||D170025|CCD|T09|2017-02-24T13:40:25.562000Z|199.291340692|-7.056076691|0.0490|0.0490||Gaia3|24.12|0.209|r|Gaia3|1.195|0.58|290|||D170025A09|1 x HSC-r2. Approximate photometry. Research only.
+||D170025|CCD|T09|2017-02-24T14:45:38.984000Z|199.288663554|-7.054597653|0.0753|0.0753||Gaia3|24.17|0.189|r|Gaia3|1.025|0.81|290|||D170025A10|1 x HSC-r2. Approximate photometry. Research only.
+||D170025|CCD|T09|2017-02-24T15:24:01.377000Z|199.287109944|-7.053744219|0.0529|0.0529||Gaia3|24.09|0.169|r|Gaia3|1.159|0.61|290|||D170025A11|1 x HSC-r2. Approximate photometry. Research only.
+||D170025|CCD|W84|2017-03-25T05:22:03.646563Z|196.815699303|-5.767033953|0.2304|0.2017|0.0198|Gaia3|23.80|0.272|VR|Gaia3|0.730|1.29|190|11||D170025A14|1 x VR. Approximate photometry. Research only.
+||D170025|CCD|X11|2017-04-22T05:18:43.285061Z|193.686584722|-4.234796522|0.1200|0.1200|-0.0865|Gaia3|23.90|0.226|r|Gaia3|0.850|1.16|600|||D170025X01|4 OmegaCAM images. Weighted epoch. Approximate photometry. Research only.
